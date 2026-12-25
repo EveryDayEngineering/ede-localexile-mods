@@ -16,7 +16,8 @@
       "id": "modfinder",
       "version": "1.0.0",
       "compatibleClientVersions": [
-        "0.9.1-beta"
+        "0.9.1-beta",
+        "0.10.0-beta"
       ],
       "path": "mods/modfinder"
     },
