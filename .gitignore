@@ -1,0 +1,22 @@
+# Built mods reach players through releases, never through the repository (AGENTS.md).
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+*.zip
+*.nupkg
+
+# .github/scripts/build-release.ps1 builds the release zips here.
+/out/
+
+# Editor, OS, and local runtime files.
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+.DS_Store
+Thumbs.db
+data/
+/Mods/
